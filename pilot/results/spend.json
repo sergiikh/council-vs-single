@@ -1,0 +1,60 @@
+{
+ "spent": 2.71135,
+ "runs": [
+  {
+   "tag": "probe",
+   "model": "gpt-6.3-astra",
+   "effort": "low",
+   "max_out": 3000,
+   "n": 2,
+   "acc": 0.5,
+   "usd_per_problem": 0.0233,
+   "spent": 0.0487,
+   "errors": 0
+  },
+  {
+   "tag": "A1",
+   "model": "gpt-6.3-astra",
+   "effort": "low",
+   "max_out": 3000,
+   "n": 20,
+   "acc": 0.25,
+   "usd_per_problem": 0.0504,
+   "spent": 1.0282,
+   "errors": 0
+  },
+  {
+   "tag": "S1",
+   "model": "gpt-6.2-sol",
+   "effort": "low",
+   "max_out": 3000,
+   "n": 20,
+   "acc": 0.3,
+   "usd_per_problem": 0.0187,
+   "spent": 0.3936,
+   "errors": 0
+  },
+  {
+   "tag": "C1",
+   "model": "gemini-4-carbon",
+   "effort": "low",
+   "max_out": 3000,
+   "n": 20,
+   "acc": 0.0,
+   "usd_per_problem": 0.062,
+   "spent": 1.241,
+   "errors": 0
+  },
+  {
+   "tag": "C-probe-minimal",
+   "model": "gemini-4-carbon",
+   "effort": "minimal",
+   "max_out": 3000,
+   "n": 2,
+   "acc": 0.0,
+   "usd_per_problem": 0.0,
+   "spent": 0.0,
+   "errors": 2
+  }
+ ]
+}

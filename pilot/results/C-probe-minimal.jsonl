@@ -1,0 +1,2 @@
+{"idx": 1, "error": "HTTP 400: [{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level MINIMAL is not supported for this model. Please retry with other thinking level.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n]", "cost": 0.0}
+{"idx": 2, "error": "HTTP 400: [{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level MINIMAL is not supported for this model. Please retry with other thinking level.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n]", "cost": 0.0}

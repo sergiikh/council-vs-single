@@ -1,0 +1,173 @@
+{
+ "data": {
+  "problems": 436,
+  "months": 11,
+  "model_configs": 86,
+  "vendors": 15,
+  "graded_attempts": 29658,
+  "three_vendor_councils": 18222,
+  "sc3_options": 155
+ },
+ "heldout": {
+  "< $0.30": {
+   "months": 7,
+   "problems_scored": 116,
+   "council": 0.6446,
+   "best_single_option": 0.6703,
+   "best_single_k1": 0.6712,
+   "gain_vs_single_option": -0.0257,
+   "ci95": [
+    -0.0443,
+    -0.0097
+   ],
+   "within_margin": false,
+   "gain_vs_single_k1": -0.0266,
+   "gain_label_assisted": -0.021,
+   "leave_one_month_out": [
+    -0.0296,
+    -0.0178
+   ],
+   "oracle_gain_over_member": 0.0549,
+   "vote_gain_over_member": -0.0221,
+   "share_of_oracle_gain_realized": -0.403,
+   "council_usd": 0.245,
+   "single_usd": 0.17,
+   "single_choice_was_sc3": 0.011,
+   "per_month_gain": {
+    "0126": -0.0092,
+    "0226": -0.0137,
+    "0326": -0.002,
+    "0426": -0.0135,
+    "0526": -0.0185,
+    "0626": -0.0729,
+    "1225": -0.05
+   }
+  },
+  "$0.30-2": {
+   "months": 11,
+   "problems_scored": 221,
+   "council": 0.8056,
+   "best_single_option": 0.8255,
+   "best_single_k1": 0.824,
+   "gain_vs_single_option": -0.0199,
+   "ci95": [
+    -0.0376,
+    -0.0042
+   ],
+   "within_margin": false,
+   "gain_vs_single_k1": -0.0184,
+   "gain_label_assisted": -0.0181,
+   "leave_one_month_out": [
+    -0.0231,
+    -0.0136
+   ],
+   "oracle_gain_over_member": 0.0485,
+   "vote_gain_over_member": -0.0193,
+   "share_of_oracle_gain_realized": -0.397,
+   "council_usd": 1.525,
+   "single_usd": 0.748,
+   "single_choice_was_sc3": 0.038,
+   "per_month_gain": {
+    "0126": 0.0125,
+    "0226": -0.0119,
+    "0326": 0.0033,
+    "0426": -0.0825,
+    "0526": -0.0495,
+    "0626": -0.0542,
+    "0826": 0.0114,
+    "0926": -0.01,
+    "1026": 0.0075,
+    "1126": -0.02,
+    "1225": -0.0256
+   }
+  },
+  "> $2": {
+   "months": 11,
+   "problems_scored": 221,
+   "council": 0.825,
+   "best_single_option": 0.83,
+   "best_single_k1": 0.8288,
+   "gain_vs_single_option": -0.0049,
+   "ci95": [
+    -0.0174,
+    0.0073
+   ],
+   "within_margin": true,
+   "gain_vs_single_k1": -0.0038,
+   "gain_label_assisted": -0.0011,
+   "leave_one_month_out": [
+    -0.0089,
+    -0.0015
+   ],
+   "oracle_gain_over_member": 0.0689,
+   "vote_gain_over_member": -0.0059,
+   "share_of_oracle_gain_realized": -0.085,
+   "council_usd": 14.165,
+   "single_usd": 3.677,
+   "single_choice_was_sc3": 0.059,
+   "per_month_gain": {
+    "0126": 0.0095,
+    "0226": -0.0231,
+    "0326": 0.0347,
+    "0426": -0.0395,
+    "0526": 0.0135,
+    "0626": -0.0333,
+    "0826": 0.0,
+    "0926": 0.0,
+    "1026": 0.0,
+    "1126": 0.0,
+    "1225": -0.0161
+   }
+  }
+ },
+ "chronological": {
+  "$0.30-2": {
+   "months": 9,
+   "gain": -0.0348,
+   "ci95": [
+    -0.0593,
+    -0.0118
+   ],
+   "council_usd": 2.672,
+   "single_usd": 1.098
+  },
+  "< $0.30": {
+   "months": 6,
+   "gain": 0.0042,
+   "ci95": [
+    -0.025,
+    0.0375
+   ],
+   "council_usd": 0.717,
+   "single_usd": 0.298
+  },
+  "> $2": {
+   "months": 8,
+   "gain": 0.0083,
+   "ci95": [
+    -0.0156,
+    0.0438
+   ],
+   "council_usd": 11.628,
+   "single_usd": 1.789
+  }
+ },
+ "error_overlap_matched": {
+  "matched_same_vendor_pairs": 302,
+  "months": 11,
+  "p_both_wrong_same_vendor": 0.2684,
+  "p_both_wrong_cross_vendor": 0.2575,
+  "p_both_wrong_if_independent": 0.1692,
+  "difference_same_minus_cross": 0.0086,
+  "ci95": [
+   0.0049,
+   0.0122
+  ]
+ },
+ "settings": {
+  "seed": 0,
+  "splits": 100,
+  "bootstrap": 5000,
+  "equivalence_margin_post_hoc": 0.03
+ }
+}
